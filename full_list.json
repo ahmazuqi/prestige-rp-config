@@ -2214,269 +2214,269 @@
                   },
                   {
                       "name":  "SAMPCOL.img",
-                      "path":  "SAMPCOL.img",
+                      "path":  "models/SAMPCOL.img",
                       "size":  4253696,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/SAMPCOL.img",
                       "gpu":  "all"
                   },
                   {
                       "name":  "cutscene.img",
-                      "path":  "cutscene.img",
+                      "path":  "models/cutscene.img",
                       "size":  16029696,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/cutscene.img",
                       "gpu":  "all"
                   },
                   {
                       "name":  "gta3.img",
-                      "path":  "gta3.img",
+                      "path":  "models/gta3.img",
                       "size":  283521024,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/gta3.img",
                       "gpu":  "all"
                   },
                   {
                       "name":  "gta_int.img",
-                      "path":  "gta_int.img",
+                      "path":  "models/gta_int.img",
                       "size":  44836864,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/gta_int.img",
                       "gpu":  "all"
                   },
                   {
                       "name":  "menu.dxt.dat",
-                      "path":  "menu/menu.dxt.dat",
+                      "path":  "texdb/menu/menu.dxt.dat",
                       "size":  7799478,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.dxt.dat",
-                      "gpu":  "all"
+                      "gpu":  "dxt"
                   },
                   {
                       "name":  "menu.dxt.tmb",
-                      "path":  "menu/menu.dxt.tmb",
+                      "path":  "texdb/menu/menu.dxt.tmb",
                       "size":  860,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.dxt.tmb",
-                      "gpu":  "all"
+                      "gpu":  "dxt"
                   },
                   {
                       "name":  "menu.dxt.toc",
-                      "path":  "menu/menu.dxt.toc",
+                      "path":  "texdb/menu/menu.dxt.toc",
                       "size":  176,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.dxt.toc",
-                      "gpu":  "all"
+                      "gpu":  "dxt"
                   },
                   {
                       "name":  "menu.etc.dat",
-                      "path":  "menu/menu.etc.dat",
+                      "path":  "texdb/menu/menu.etc.dat",
                       "size":  10822324,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.etc.dat",
-                      "gpu":  "all"
+                      "gpu":  "etc"
                   },
                   {
                       "name":  "menu.etc.tmb",
-                      "path":  "menu/menu.etc.tmb",
+                      "path":  "texdb/menu/menu.etc.tmb",
                       "size":  860,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.etc.tmb",
-                      "gpu":  "all"
+                      "gpu":  "etc"
                   },
                   {
                       "name":  "menu.etc.toc",
-                      "path":  "menu/menu.etc.toc",
+                      "path":  "texdb/menu/menu.etc.toc",
                       "size":  176,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.etc.toc",
-                      "gpu":  "all"
+                      "gpu":  "etc"
                   },
                   {
                       "name":  "menu.pvr.dat",
-                      "path":  "menu/menu.pvr.dat",
+                      "path":  "texdb/menu/menu.pvr.dat",
                       "size":  10822324,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.pvr.dat",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "menu.pvr.tmb",
-                      "path":  "menu/menu.pvr.tmb",
+                      "path":  "texdb/menu/menu.pvr.tmb",
                       "size":  860,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.pvr.tmb",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "menu.pvr.toc",
-                      "path":  "menu/menu.pvr.toc",
+                      "path":  "texdb/menu/menu.pvr.toc",
                       "size":  176,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.pvr.toc",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "menu.txt",
-                      "path":  "menu/menu.txt",
+                      "path":  "texdb/menu/menu.txt",
                       "size":  3342,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.txt",
                       "gpu":  "all"
                   },
                   {
                       "name":  "menu.unc.tmb",
-                      "path":  "menu/menu.unc.tmb",
+                      "path":  "texdb/menu/menu.unc.tmb",
                       "size":  860,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/menu/menu.unc.tmb",
                       "gpu":  "all"
                   },
                   {
                       "name":  "player.img",
-                      "path":  "player.img",
+                      "path":  "models/player.img",
                       "size":  16412672,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/player.img",
                       "gpu":  "all"
                   },
                   {
                       "name":  "player.pvr.dat",
-                      "path":  "player/player.pvr.dat",
+                      "path":  "texdb/player/player.pvr.dat",
                       "size":  6569414,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/player/player.pvr.dat",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "player.pvr.tmb",
-                      "path":  "player/player.pvr.tmb",
+                      "path":  "texdb/player/player.pvr.tmb",
                       "size":  6940,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/player/player.pvr.tmb",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "player.pvr.toc",
-                      "path":  "player/player.pvr.toc",
+                      "path":  "texdb/player/player.pvr.toc",
                       "size":  1580,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/player/player.pvr.toc",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "player.txt",
-                      "path":  "player/player.txt",
+                      "path":  "texdb/player/player.txt",
                       "size":  27810,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/player/player.txt",
                       "gpu":  "all"
                   },
                   {
                       "name":  "playerhi.pvr.dat",
-                      "path":  "playerhi/playerhi.pvr.dat",
+                      "path":  "texdb/playerhi/playerhi.pvr.dat",
                       "size":  27658902,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/playerhi/playerhi.pvr.dat",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "playerhi.pvr.tmb",
-                      "path":  "playerhi/playerhi.pvr.tmb",
+                      "path":  "texdb/playerhi/playerhi.pvr.tmb",
                       "size":  6940,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/playerhi/playerhi.pvr.tmb",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "playerhi.pvr.toc",
-                      "path":  "playerhi/playerhi.pvr.toc",
+                      "path":  "texdb/playerhi/playerhi.pvr.toc",
                       "size":  1580,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/playerhi/playerhi.pvr.toc",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "playerhi.txt",
-                      "path":  "playerhi/playerhi.txt",
+                      "path":  "texdb/playerhi/playerhi.txt",
                       "size":  28087,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/playerhi/playerhi.txt",
                       "gpu":  "all"
                   },
                   {
                       "name":  "samp.img",
-                      "path":  "samp.img",
+                      "path":  "models/samp.img",
                       "size":  36902912,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp.img",
                       "gpu":  "all"
                   },
                   {
                       "name":  "samp.dxt.dat",
-                      "path":  "samp/samp.dxt.dat",
+                      "path":  "texdb/samp/samp.dxt.dat",
                       "size":  22144848,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.dxt.dat",
-                      "gpu":  "all"
+                      "gpu":  "dxt"
                   },
                   {
                       "name":  "samp.dxt.tmb",
-                      "path":  "samp/samp.dxt.tmb",
+                      "path":  "texdb/samp/samp.dxt.tmb",
                       "size":  21376,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.dxt.tmb",
-                      "gpu":  "all"
+                      "gpu":  "dxt"
                   },
                   {
                       "name":  "samp.dxt.toc",
-                      "path":  "samp/samp.dxt.toc",
+                      "path":  "texdb/samp/samp.dxt.toc",
                       "size":  6176,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.dxt.toc",
-                      "gpu":  "all"
+                      "gpu":  "dxt"
                   },
                   {
                       "name":  "samp.etc.dat",
-                      "path":  "samp/samp.etc.dat",
+                      "path":  "texdb/samp/samp.etc.dat",
                       "size":  33279656,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.etc.dat",
-                      "gpu":  "all"
+                      "gpu":  "etc"
                   },
                   {
                       "name":  "samp.etc.tmb",
-                      "path":  "samp/samp.etc.tmb",
+                      "path":  "texdb/samp/samp.etc.tmb",
                       "size":  21376,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.etc.tmb",
-                      "gpu":  "all"
+                      "gpu":  "etc"
                   },
                   {
                       "name":  "samp.etc.toc",
-                      "path":  "samp/samp.etc.toc",
+                      "path":  "texdb/samp/samp.etc.toc",
                       "size":  6176,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.etc.toc",
-                      "gpu":  "all"
+                      "gpu":  "etc"
                   },
                   {
                       "name":  "samp.pvr.dat",
-                      "path":  "samp/samp.pvr.dat",
+                      "path":  "texdb/samp/samp.pvr.dat",
                       "size":  13894248,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.pvr.dat",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "samp.pvr.tmb",
-                      "path":  "samp/samp.pvr.tmb",
+                      "path":  "texdb/samp/samp.pvr.tmb",
                       "size":  21376,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.pvr.tmb",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "samp.pvr.toc",
-                      "path":  "samp/samp.pvr.toc",
+                      "path":  "texdb/samp/samp.pvr.toc",
                       "size":  6176,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.pvr.toc",
-                      "gpu":  "all"
+                      "gpu":  "pvr"
                   },
                   {
                       "name":  "samp.txt",
-                      "path":  "samp/samp.txt",
+                      "path":  "texdb/samp/samp.txt",
                       "size":  89582,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.txt",
                       "gpu":  "all"
                   },
                   {
                       "name":  "samp.unc.dat",
-                      "path":  "samp/samp.unc.dat",
+                      "path":  "texdb/samp/samp.unc.dat",
                       "size":  33150952,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.unc.dat",
-                      "gpu":  "all"
+                      "gpu":  "etc"
                   },
                   {
                       "name":  "samp.unc.tmb",
-                      "path":  "samp/samp.unc.tmb",
+                      "path":  "texdb/samp/samp.unc.tmb",
                       "size":  22528,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.unc.tmb",
-                      "gpu":  "all"
+                      "gpu":  "etc"
                   },
                   {
                       "name":  "samp.unc.toc",
-                      "path":  "samp/samp.unc.toc",
+                      "path":  "texdb/samp/samp.unc.toc",
                       "size":  6156,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/common/samp/samp.unc.toc",
-                      "gpu":  "all"
+                      "gpu":  "etc"
                   },
                   {
                       "name":  "cutscene.dxt.dat",
