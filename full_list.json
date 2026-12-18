@@ -1,4 +1,4 @@
-﻿{
+{
     "files":  [
                   {
                       "name":  "Adjustable.cfg",
@@ -3065,6 +3065,20 @@
                       "size":  59636,
                       "url":  "https://archive.org/download/prestige-client-data/texdb/pvr/txd/txd.unc.tmb",
                       "gpu":  "pvr"
+                  },
+                  {
+                      "name":  "libsampx.so",
+                      "path":  "../mods/arm64-v8a/libsampx.so",
+                      "size":  11741640,
+                      "url":  "https://raw.githubusercontent.com/ahmazuqi/prestige-rp-config/main/mods/arm64-v8a/libsampx.so",
+                      "gpu":  "all"
+                  },
+                  {
+                      "name":  "libsampx.so",
+                      "path":  "../mods/armeabi-v7a/libsampx.so",
+                      "size":  8979692,
+                      "url":  "https://raw.githubusercontent.com/ahmazuqi/prestige-rp-config/main/mods/armeabi-v7a/libsampx.so",
+                      "gpu":  "all"
                   }
               ]
 }
