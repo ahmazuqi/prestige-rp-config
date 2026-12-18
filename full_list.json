@@ -99,13 +99,6 @@
                       "gpu":  "all"
                   },
                   {
-                      "name":  "settings.json",
-                      "path":  "SAMP/settings.json",
-                      "size":  241,
-                      "url":  "https://archive.org/download/prestige-client-data/SAMP/settings.json",
-                      "gpu":  "all"
-                  },
-                  {
                       "name":  "tracks2.dat",
                       "path":  "SAMP/tracks2.dat",
                       "size":  1,
